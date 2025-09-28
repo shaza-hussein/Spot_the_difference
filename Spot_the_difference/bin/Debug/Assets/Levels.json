@@ -1,0 +1,71 @@
+{
+    "Levels": [
+      {
+        "Level": 1,
+        "Image1Path": "Assets/STD_easy1_1.jpg",
+        "Image2Path": "Assets/STD_easy1_2.jpg",
+        "Differences": [
+          {"X": 315, "Y": 327},
+          {"X": 315, "Y": 271},
+          {"X": 315, "Y": 144}
+        ]
+      },
+      {
+        "Level": 2,
+        "Image1Path": "Assets/STD_easy2_1.jpg",
+        "Image2Path": "Assets/STD_easy2_2.jpg",
+        "Differences": [
+          {"X": 63, "Y": 501},
+          {"X": 487, "Y": 382},
+          {"X": 265, "Y": 459}
+        ]
+      },
+      {
+        "Level": 3,
+        "Image1Path": "Assets/STD_mid1_1.jpg",
+        "Image2Path": "Assets/STD_mid1_2.jpg",
+        "Differences": [
+          {"X": 420, "Y": 126},
+          {"X": 91, "Y": 213},
+          {"X": 195, "Y": 318}
+        ]
+      },
+      {
+        "Level": 4,
+        "Image1Path": "Assets/STD_mid2_1.jpg",
+        "Image2Path": "Assets/STD_mid2_2.jpg",
+        "Differences": [
+          {"X": 196, "Y": 520},
+          {"X": 340, "Y": 180},
+          {"X": 469, "Y": 349}
+        ]
+      },
+      {
+        "Level": 5,
+        "Image1Path": "Assets/STD_hard1_1.jpg",
+        "Image2Path": "Assets/STD_hard1_2.jpg",
+        "Differences": [
+          {"X": 433, "Y": 261},
+          {"X": 352, "Y": 223},
+          {"X": 333, "Y": 390},
+          {"X": 74, "Y": 273},
+          {"X": 236, "Y": 53}
+
+        ]
+      },
+      {
+        "Level": 6,
+        "Image1Path": "Assets/STD_hard2_1.jpg",
+        "Image2Path": "Assets/STD_hard2_2.jpg",
+        "Differences": [
+          {"X": 192, "Y": 72},
+          {"X": 444, "Y": 168},
+          {"X": 515, "Y": 395},
+          {"X": 200, "Y": 549},
+          {"X": 137, "Y": 290}
+
+        ]
+      }
+    ]
+  }
+  

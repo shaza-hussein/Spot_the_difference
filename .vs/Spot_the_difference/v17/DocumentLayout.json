@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Spot_the_difference\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|d:\\spot_the_difference\\spot_the_difference\\projectmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|solutionrelative:spot_the_difference\\projectmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|D:\\Spot_the_difference\\spot_the_difference\\gamefeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|solutionrelative:spot_the_difference\\gamefeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|D:\\Spot_the_difference\\spot_the_difference\\gamecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|solutionrelative:spot_the_difference\\gamecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|D:\\Spot_the_difference\\spot_the_difference\\projectmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|solutionrelative:spot_the_difference\\projectmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|D:\\Spot_the_difference\\spot_the_difference\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAA4FD59-4E08-4A1F-A0D5-439F96286DD2}|Spot_the_difference\\Spot_the_difference.csproj|solutionrelative:spot_the_difference\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectMain.Designer.cs",
+              "DocumentMoniker": "D:\\Spot_the_difference\\Spot_the_difference\\ProjectMain.Designer.cs",
+              "RelativeDocumentMoniker": "Spot_the_difference\\ProjectMain.Designer.cs",
+              "ToolTip": "D:\\Spot_the_difference\\Spot_the_difference\\ProjectMain.Designer.cs",
+              "RelativeToolTip": "Spot_the_difference\\ProjectMain.Designer.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAswNkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T20:36:07.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Spot_the_difference\\Spot_the_difference\\Program.cs",
+              "RelativeDocumentMoniker": "Spot_the_difference\\Program.cs",
+              "ToolTip": "D:\\Spot_the_difference\\Spot_the_difference\\Program.cs",
+              "RelativeToolTip": "Spot_the_difference\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T20:03:21.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectMain.cs",
+              "DocumentMoniker": "D:\\Spot_the_difference\\Spot_the_difference\\ProjectMain.cs",
+              "RelativeDocumentMoniker": "Spot_the_difference\\ProjectMain.cs",
+              "ToolTip": "D:\\Spot_the_difference\\Spot_the_difference\\ProjectMain.cs",
+              "RelativeToolTip": "Spot_the_difference\\ProjectMain.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAA4wKUBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T19:59:06.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameFeatures.cs",
+              "DocumentMoniker": "D:\\Spot_the_difference\\Spot_the_difference\\GameFeatures.cs",
+              "RelativeDocumentMoniker": "Spot_the_difference\\GameFeatures.cs",
+              "ToolTip": "D:\\Spot_the_difference\\Spot_the_difference\\GameFeatures.cs",
+              "RelativeToolTip": "Spot_the_difference\\GameFeatures.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwEYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T19:48:38.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameCore.cs",
+              "DocumentMoniker": "D:\\Spot_the_difference\\Spot_the_difference\\GameCore.cs",
+              "RelativeDocumentMoniker": "Spot_the_difference\\GameCore.cs",
+              "ToolTip": "D:\\Spot_the_difference\\Spot_the_difference\\GameCore.cs",
+              "RelativeToolTip": "Spot_the_difference\\GameCore.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAYwGkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T19:48:19.064Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

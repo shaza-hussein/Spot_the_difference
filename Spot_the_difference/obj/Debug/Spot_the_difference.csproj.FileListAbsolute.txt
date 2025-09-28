@@ -1,0 +1,93 @@
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\Spot_the_difference.exe.config
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\Spot_the_difference.exe
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\Spot_the_difference.pdb
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.csproj.AssemblyReference.cache
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.Properties.Resources.resources
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.csproj.GenerateResource.cache
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.csproj.CoreCompileInputs.cache
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.exe
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.pdb
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\obj\Debug\SpotTheDifferenceApp.MainForm.resources
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Buffers.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Memory.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Text.Json.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.ValueTuple.dll
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Buffers.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Memory.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Text.Json.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\bin\Debug\System.ValueTuple.xml
+C:\Users\Ali Sliman\source\repos\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the.9403FDC1.Up2Date
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Spot_the_difference.exe.config
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Spot_the_difference.exe
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Spot_the_difference.pdb
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Buffers.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.IO.Pipelines.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Memory.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Numerics.Vectors.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Text.Encodings.Web.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Text.Json.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.ValueTuple.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Buffers.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.IO.Pipelines.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Memory.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Numerics.Vectors.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Text.Encodings.Web.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Text.Json.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.ValueTuple.xml
+D:\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.csproj.AssemblyReference.cache
+D:\Spot_the_difference\Spot_the_difference\obj\Debug\SpotTheDifferenceApp.MainForm.resources
+D:\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.Properties.Resources.resources
+D:\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.csproj.GenerateResource.cache
+D:\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.csproj.CoreCompileInputs.cache
+D:\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the.9403FDC1.Up2Date
+D:\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.exe
+D:\Spot_the_difference\Spot_the_difference\obj\Debug\Spot_the_difference.pdb
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Emgu.CV.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\MathNet.Numerics.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.Asio.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.Core.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.Midi.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.Wasapi.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.WinForms.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.WinMM.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Drawing.Common.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Security.AccessControl.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Security.Principal.Windows.dll
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Emgu.CV.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\MathNet.Numerics.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Microsoft.Win32.Registry.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.Asio.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.Core.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.Midi.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.Wasapi.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.WinForms.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\NAudio.WinMM.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Drawing.Common.pdb
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Drawing.Common.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Security.AccessControl.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\System.Security.Principal.Windows.xml
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Assets\sounds\correct_click.wav
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Assets\sounds\wrong_click.wav
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Assets\sounds\lose.wav
+D:\Spot_the_difference\Spot_the_difference\bin\Debug\Assets\sounds\win.wav
